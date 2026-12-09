@@ -1,7 +1,7 @@
 # Wedding RSVP — Jessel & Jimmy
 
 Modern Tropical Elegance · Chocolate Brown, Taupe, Champagne, Cream
-Wedding: **January 18, 2027** · RSVP deadline: **December 15, 2026**
+Wedding: **April 19, 2027** · RSVP deadline: **March 19, 2027**
 
 This version runs on **Vercel Functions + Neon Postgres**, not Google Apps Script.
 The pages look and work the same way as the Apps Script version.
